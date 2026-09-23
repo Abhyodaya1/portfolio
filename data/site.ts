@@ -17,6 +17,9 @@ export const site = {
   linkedin:
     "https://www.linkedin.com/in/abhyodaya-pratap-singh-895190258/",
 
+  resume:
+    "https://drive.google.com/file/d/1g5wLt9E85BxwSsZR1KMUkUG2x5gxmsrH/view?usp=drive_link",
+
   navigation: [
     {
       label: "Work",

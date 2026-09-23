@@ -1,5 +1,6 @@
 import { site } from "@/data/site";
 import Portrait from "./Portrait";
+import SocialLinks from "./SocialLinks";
 
 export default function Hero() {
   return (
@@ -35,6 +36,9 @@ export default function Hero() {
             <p className="hero-description">
               {site.tagline}
             </p>
+
+            {/* Social Links — centered beneath tagline */}
+            <SocialLinks />
           </div>
 
           <Portrait />

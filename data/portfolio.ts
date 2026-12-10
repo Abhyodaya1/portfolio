@@ -311,9 +311,9 @@ export const STACK_LAYERS: StackLayer[] = [
     title: "AI & ML Pipelines",
     shortLabel: "AI & ML",
     previewText:
-      "LLM Pipelines · RAG · Prompt Engineering · LLM Evals · Whisper · Embeddings · OpenCV · MediaPipe",
+      "LLM Pipelines · RAG · LangChain · LangGraph · Agentic AI · Whisper ASR · OpenCV · MediaPipe",
     fullText:
-      "LLM Pipelines · RAG · Prompt Engineering · LLM Evals · Whisper · Embeddings · OpenCV · MediaPipe · TensorFlow.js · Scikit-learn",
+      "LLM Integration · RAG · Model Fine-Tuning · LangChain · LangGraph · Agentic AI Workflows · Prompt Engineering · Whisper ASR · OpenCV · MediaPipe · MobileNetV2 · Scikit-learn",
     surfaceClass: "bg-light-surface-container-lowest",
   },
   {
@@ -323,9 +323,9 @@ export const STACK_LAYERS: StackLayer[] = [
     title: "Mobile / React Native",
     shortLabel: "Mobile / RN",
     previewText:
-      "React Native · Expo · FlashList · TypeScript · iOS & Android Builds · Razorpay · Offline Sync",
+      "React Native · Expo · FlashList · Redux Toolkit · TypeScript · Firebase · Razorpay · Offline Sync",
     fullText:
-      "React Native · Expo · FlashList · TypeScript · iOS & Android Builds · Razorpay · Offline Sync",
+      "React Native · Expo · FlashList · Redux Toolkit · TypeScript · Firebase · iOS & Android Builds · Razorpay · Offline Caching",
     surfaceClass: "bg-light-surface-container-low",
   },
   {
@@ -335,9 +335,9 @@ export const STACK_LAYERS: StackLayer[] = [
     title: "Full-Stack Web & APIs",
     shortLabel: "Full-Stack Web",
     previewText:
-      "Next.js · Node.js · Express.js · WebSockets · WebRTC · Microservices · PostgreSQL · Redis",
+      "React · Next.js · Node.js · Express.js · FastAPI · PostgreSQL · Redis · WebRTC · WebSockets",
     fullText:
-      "Next.js · Node.js · Express.js · REST APIs · WebSockets · WebRTC · Microservices · Flask · PostgreSQL · Redis",
+      "React · Next.js · Node.js · Express.js · FastAPI · Flask · REST APIs · WebSockets · Socket.IO · WebRTC · Microservices · PostgreSQL · Redis · MySQL · MongoDB · Supabase",
     surfaceClass: "bg-light-surface-container",
   },
   {
@@ -347,11 +347,60 @@ export const STACK_LAYERS: StackLayer[] = [
     title: "Systems / C++ & Infra",
     shortLabel: "Systems / C++",
     previewText:
-      "C++ · Python · TypeScript · SQL · Docker · Oracle Cloud · FFmpeg · Linux",
+      "C++ · Python · TypeScript · SQL · Docker · Oracle Cloud (OCI) · SQLite · FFmpeg · Git",
     fullText:
-      "C++ · Python · TypeScript · SQL · Docker · Oracle Cloud · FFmpeg · Linux · Git",
+      "C++ · Python · TypeScript · JavaScript · SQL · Docker · Oracle Cloud (OCI) · SQLite · FFmpeg · Cloudinary · Git · Jira · Linux",
     surfaceClass: "bg-light-surface-container-lowest",
   },
+];
+
+export interface TechTile {
+  name: string;
+  group: "Frontend & Mobile" | "Backend & Data" | "AI & Vision" | "Systems & Cloud";
+}
+
+export const TECH_TILES_ROW_1: TechTile[] = [
+  { name: "React Native", group: "Frontend & Mobile" },
+  { name: "Next.js", group: "Frontend & Mobile" },
+  { name: "React", group: "Frontend & Mobile" },
+  { name: "TypeScript", group: "Frontend & Mobile" },
+  { name: "Redux Toolkit", group: "Frontend & Mobile" },
+  { name: "FlashList", group: "Frontend & Mobile" },
+  { name: "Expo", group: "Frontend & Mobile" },
+  { name: "Firebase", group: "Frontend & Mobile" },
+  { name: "Tailwind CSS", group: "Frontend & Mobile" },
+  { name: "Node.js", group: "Backend & Data" },
+  { name: "Express.js", group: "Backend & Data" },
+  { name: "FastAPI", group: "Backend & Data" },
+  { name: "PostgreSQL", group: "Backend & Data" },
+  { name: "Redis", group: "Backend & Data" },
+  { name: "MySQL", group: "Backend & Data" },
+  { name: "MongoDB", group: "Backend & Data" },
+  { name: "SQLite", group: "Backend & Data" },
+  { name: "Supabase", group: "Backend & Data" },
+];
+
+export const TECH_TILES_ROW_2: TechTile[] = [
+  { name: "WebRTC", group: "Backend & Data" },
+  { name: "WebSockets", group: "Backend & Data" },
+  { name: "Socket.IO", group: "Backend & Data" },
+  { name: "Microservices", group: "Backend & Data" },
+  { name: "Razorpay", group: "Backend & Data" },
+  { name: "LangChain", group: "AI & Vision" },
+  { name: "LangGraph", group: "AI & Vision" },
+  { name: "RAG", group: "AI & Vision" },
+  { name: "Agentic AI", group: "AI & Vision" },
+  { name: "Groq LLMs", group: "AI & Vision" },
+  { name: "Whisper ASR", group: "AI & Vision" },
+  { name: "OpenCV", group: "AI & Vision" },
+  { name: "MediaPipe", group: "AI & Vision" },
+  { name: "MobileNetV2", group: "AI & Vision" },
+  { name: "Python", group: "Systems & Cloud" },
+  { name: "C++", group: "Systems & Cloud" },
+  { name: "Docker", group: "Systems & Cloud" },
+  { name: "Oracle Cloud (OCI)", group: "Systems & Cloud" },
+  { name: "FFmpeg", group: "Systems & Cloud" },
+  { name: "Git", group: "Systems & Cloud" },
 ];
 
 export const CAMPUS_LEADERSHIP = [

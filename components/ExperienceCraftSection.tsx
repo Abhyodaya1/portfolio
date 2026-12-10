@@ -4,6 +4,7 @@ import React, { useCallback, useEffect, useRef, useState } from "react";
 import dynamic from "next/dynamic";
 import { ArrowRight, Layers, Pencil } from "lucide-react";
 import { EXPERIENCES, STACK_LAYERS } from "@/data/portfolio";
+import TechMarqueeTiles from "@/components/TechMarqueeTiles";
 
 const FujiSceneSvg = dynamic(() => import("@/components/FujiSceneSvg"), {
   ssr: false,
@@ -651,6 +652,8 @@ const ExperienceCraftSection = React.memo(function ExperienceCraftSection() {
               </div>
             </div>
           </div>
+
+          <TechMarqueeTiles />
 
           <FujiSceneSvg
             svgRef={fujiSvgRef}

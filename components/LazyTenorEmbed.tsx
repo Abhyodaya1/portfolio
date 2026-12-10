@@ -10,6 +10,15 @@ interface LazyTenorEmbedProps {
   rootMargin?: string;
 }
 
+const LOCAL_MEDIA_MAP: Record<
+  string,
+  { src: string; type: "gif" | "mp4" }
+> = {
+  "23945774": { src: "/media/gintoki-avatar.gif", type: "gif" },
+  "8826892": { src: "/media/gintama-oddjobs.mp4", type: "mp4" },
+  "25959740": { src: "/media/gintoki-var.gif", type: "gif" },
+};
+
 const LazyTenorEmbed = React.memo(function LazyTenorEmbed({
   embedId,
   title,
@@ -45,17 +54,44 @@ const LazyTenorEmbed = React.memo(function LazyTenorEmbed({
     return () => observer.disconnect();
   }, [shouldLoad, rootMargin]);
 
+  const localAsset = LOCAL_MEDIA_MAP[embedId];
+
   return (
     <div ref={containerRef} className="w-full h-full">
       {shouldLoad ? (
-        <iframe
-          src={`https://tenor.com/embed/${embedId}`}
-          title={title}
-          loading="lazy"
-          scrolling="no"
-          frameBorder={0}
-          className={className}
-        />
+        localAsset ? (
+          localAsset.type === "mp4" ? (
+            <video
+              src={localAsset.src}
+              aria-label={title}
+              autoPlay
+              loop
+              muted
+              playsInline
+              preload={eager ? "auto" : "metadata"}
+              className={`object-cover ${className}`}
+            />
+          ) : (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img
+              src={localAsset.src}
+              alt={title}
+              decoding="async"
+              fetchPriority={eager ? "high" : "low"}
+              loading={eager ? "eager" : "lazy"}
+              className={`object-cover ${className}`}
+            />
+          )
+        ) : (
+          <iframe
+            src={`https://tenor.com/embed/${embedId}`}
+            title={title}
+            loading="lazy"
+            scrolling="no"
+            frameBorder={0}
+            className={className}
+          />
+        )
       ) : (
         <div
           aria-hidden="true"

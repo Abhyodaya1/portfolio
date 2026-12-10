@@ -351,8 +351,21 @@ const HeroSection = React.memo(function HeroSection() {
             </div>
 
             <div className="relative flex flex-col items-center justify-center text-center px-gutter-md">
-              {CompassCrosshairSvg}
-              <span className="font-label text-label-sm text-accent-deep mt-gutter-xs">
+              <div className="relative w-32 h-32 rounded-full overflow-hidden bg-light-surface-container-low shadow-md ring-1 ring-light-primary/15">
+                <LazyTenorEmbed
+                  embedId="8826892"
+                  title="Gintama Odd Jobs orbital loop"
+                  eager
+                  className="w-full h-full border-0 outline-none pointer-events-none scale-[1.12] grayscale-[15%] contrast-[1.04] sepia-[8%] mix-blend-multiply"
+                />
+                <div
+                  aria-hidden="true"
+                  className="pointer-events-none absolute inset-0 flex items-center justify-center opacity-45"
+                >
+                  {CompassCrosshairSvg}
+                </div>
+              </div>
+              <span className="font-label text-label-sm text-accent-deep mt-gutter-sm">
                 + {activeOrbit.detail}
               </span>
             </div>

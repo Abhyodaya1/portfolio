@@ -322,7 +322,7 @@ const ProjectsShowcase = React.memo(function ProjectsShowcase() {
                     <div className="flex flex-col gap-gutter-md">
                       <div className="flex items-center justify-between gap-gutter-sm">
                         <span className="font-label text-label-sm text-accent-deep tabular-nums uppercase">
-                          {project.index} // {project.category}
+                          {`${project.index} // ${project.category}`}
                         </span>
                         <span className="font-label text-label-sm text-light-primary uppercase">
                           {project.badge}
